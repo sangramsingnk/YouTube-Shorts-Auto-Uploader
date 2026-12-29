@@ -1,0 +1,2 @@
+video,thumbnail,title,description,tags,category_id,made_for_kids,visibility,publish_at,short
+videos/example_001.mp4,,Example travel Short,"In this video, explore a beautiful destination.",Travel|Shorts,19,false,private,,true
